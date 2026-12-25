@@ -1,0 +1,3 @@
+pymysql[rsa]==1.1.*
+python-dotenv==1.*
+pytest==8.*
